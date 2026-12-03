@@ -1,0 +1,28 @@
+name: jackaroo_offline
+description: "ألعاب بدون نت — traidmodz.org"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.8.1
+  path_provider: ^2.1.5
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.0.1
+  sensors_plus: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/jk2/
+    - assets/cards/
+    - assets/audio/
+    - assets/rx/
